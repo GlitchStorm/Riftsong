@@ -1,0 +1,10 @@
+{
+  "name": "riftsong",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A retro side-scroller where your loot is the soundtrack.",
+  "scripts": {
+    "start": "python -m http.server 5173"
+  }
+}
